@@ -14,7 +14,7 @@ XML File
 
  1.1.2.	Description
 
-	The areas.xml file contains a list of all areas and in each area a list of all its locations. Only the IDs are stored. All distances information are provided by the matrices.xml file using the locations IDs.
+The areas.xml file contains a list of all areas and in each area a list of all its locations. Only the IDs are stored. All distances information are provided by the matrices.xml file using the locations IDs.
 
  1.1.3.	Details
 
