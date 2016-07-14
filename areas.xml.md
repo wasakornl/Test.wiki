@@ -2,13 +2,13 @@ File #1: areas.xml
 
 XML File
 
-````<?xml version="1.0"?> ````
-````      <areas version="2.0">  ````
-````        <area id="xs:integer">  ````
-````        <location id="xs:integer"/>  ````
-````        ⁞  `````
-````        </area>  ````
-````     </areas>  ````
+````<?xml version="1.0"?> 
+      <areas version="2.0">  
+        <area id="xs:integer">  
+        <location id="xs:integer"/>  
+        ⁞  
+        </area>  
+     </areas>  ````
 
 
  1.1.2.	Description
