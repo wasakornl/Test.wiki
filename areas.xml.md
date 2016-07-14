@@ -17,7 +17,7 @@ XML File
 
  1.1.3.	Details
 
-Line **4**: Field  **area**  Attribute  **id**  Description  **Id number of a given area.**
+Line `4`: Field  `area`  Attribute  `id`  Description  **Id number of a given area.**
 
-Line **5**:  Field  **location**  Attribute  **id**  Description  **Id number of a given location.**
+Line `5`:  Field  `location`  Attribute  `id`  Description  **Id number of a given location.**
 
