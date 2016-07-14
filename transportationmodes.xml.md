@@ -28,6 +28,12 @@ The transportationmodes.xml file presents all the information regarding the avai
 
  1.2.3.	Details
 <table>
+<tr>
+    <th>Line</th>
+    <th>Field</th>
+    <th>Attribute</th>
+    <th>Description</th>
+  </tr>
 <tr><td>4 </td><td>transportationMode </td><td>id </td><td>Id of a given transportation mode (car, bus, etc.). </td></tr>
 <tr><td>5 </td><td>distanceMatrix </td><td>id </td><td>Id of the distance matrix used by this transportation mode. </td></tr>
 <tr><td>6 </td><td>timeMatrix </td><td>id </td><td>Id of the time matrix used by this transportation mode. </td></tr>
