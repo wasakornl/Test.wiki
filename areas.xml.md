@@ -17,8 +17,23 @@ XML File
 The areas.xml file contains a list of all areas and in each area a list of all its locations. Only the IDs are stored. All distances information are provided by the matrices.xml file using the locations IDs.
 
  1.1.3.	Details
-
-Line `4`: Field  `area`  Attribute  `id`  Description  **Id number of a given area.**
-
-Line `5`:  Field  `location`  Attribute  `id`  Description  **Id number of a given location.**
-
+<table>
+  <tr>
+    <th>Line</th>
+    <th>Field</th>
+    <th>Attribute</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>area</td>
+    <td>id</td>
+    <td>Id number of a given area.</td>
+  </tr>
+<tr>
+    <td>5</td>
+    <td>location</td>
+    <td>id</td>
+    <td>Id number of a given location.</td>
+  </tr>
+</table>
