@@ -1,6 +1,5 @@
-File: solution.xml
 
-XML File
+##XML File
 
 	1:	<?xml version="1.0"?>
 	2:	
@@ -22,11 +21,11 @@ XML File
 	18:	  </timetable>
 	19:	</solution>
 
- 1.7.2.	Description
+##Description
 
 The solution.xml file presents a single solution obtained by the solver. It contains the timetable for the tasks and staff contained in the given problem instance.
 
- 1.7.3.	Details
+##Details
 
 <table>
 <tr>
