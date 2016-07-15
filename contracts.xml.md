@@ -1,4 +1,4 @@
-#XML File
+##XML File
 
 	1:	<?xml version="1.0"?>
 	2:	
@@ -32,11 +32,11 @@
 	30:	
 	31:	</contracts>
 
-#	Description
+##Description
 
 The contracts.xml file presents all the information regarding staff payment and work regulations. Each worker is allowed to have more than one contract.
 
-#	Details
+##Details
 
 <table>
 <tr>
