@@ -1,4 +1,3 @@
-File: areas.xml
 
 #XML File
 
