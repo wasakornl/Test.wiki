@@ -1,5 +1,5 @@
 
-#XML File
+##XML File
 
 	1:	<?xml version="1.0"?>
 	2:	
@@ -12,11 +12,11 @@
 
 
 
-#Description
+##Description
 
 The areas.xml file contains a list of all areas and in each area a list of all its locations. Only the IDs are stored. All distances information are provided by the matrices.xml file using the locations IDs.
 
-#Details
+##Details
 <table>
   <tr>
     <th>Line</th>
