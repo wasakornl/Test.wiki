@@ -2,27 +2,28 @@ File: transportationmodes.xml
 
 XML File
 
-    <?xml version="1.0"?>
-      <transportationModes version="2.0">
-      <transportationMode id="xs:integer">
-        <distanceMatrix id="xs:integer"/>
-        <timeMatrix id="xs:integer"/>
-        <availableAreas>
-          <availableInEveryArea/>
-          <area id="xs:integer"/>
-          ⁞
-        </availableAreas>
-        <costs>
-          <costMatrix id="xs:integer"/>
-          <fixedMileage mileRate="xs:float" minimumPayment="xs:float"/>
-          <tasksMileages>
-            <standardMileage mileRate="xs:float" minimumPayment="xs:float"/>
-            <mileage taskId="xs:integer" mileRate="xs:float" minimumPayment="xs:float"/>
-            ⁞
-          </tasksMileages>
-        </costs>
-      </transportationMode>
-    </transportationModes>
+	1:	<?xml version="1.0"?>
+	2:	
+	3:	<transportationModes version="2.0">
+	4:	  <transportationMode id="xs:integer">
+	5:	    <distanceMatrix id="xs:integer"/>
+	6:	    <timeMatrix id="xs:integer"/>
+	7:	    <availableAreas>
+	8:	      <availableInEveryArea/>
+	9:	      <area id="xs:integer"/>
+	10:	      ⁞
+	11:	    </availableAreas>
+	12:	    <costs>
+	13:	      <costMatrix id="xs:integer"/>
+	14:	      <fixedMileage mileRate="xs:float" minimumPayment="xs:float"/>
+	15:	      <tasksMileages>
+	16:	        <standardMileage mileRate="xs:float" minimumPayment="xs:float"/>
+	17:	        <mileage taskId="xs:integer" mileRate="xs:float" minimumPayment="xs:float"/>
+	18:	        ⁞
+	19:	      </tasksMileages>
+	20:	    </costs>
+	21:	  </transportationMode>
+	22:	</transportationModes>
 
  1.2.2.	Description
 
