@@ -1,6 +1,5 @@
-File: transportationmodes.xml
 
-XML File
+##XML File
 
 	1:	<?xml version="1.0"?>
 	2:	
@@ -25,11 +24,11 @@ XML File
 	21:	  </transportationMode>
 	22:	</transportationModes>
 
- 1.2.2.	Description
+##Description
 
 The transportationmodes.xml file presents all the information regarding the available transportation modes. Note that if different staff members use similar transportation modes (for instance, car), but the cost is calculated differently, two different transportation modes should be used, one for each staff member.
 
- 1.2.3.	Details
+##Details
 <table>
 <tr>
     <th>Line</th>
