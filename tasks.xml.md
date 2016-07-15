@@ -63,7 +63,7 @@ The tasks.xml file presents the information regarding the visits. It describes w
 <tr><td>14:</td><td>skill</td><td>preferenceLevel</td><td>Preference level of the skill. The default value is '1', meaning that in case this field is not present, the skill is mandatory. Default value: 1.0. </td></tr>
 <tr><td>17:</td><td>staffRequirements</td><td>-</td><td>A list of required/denied/preferred staff members to performed the given task. </td></tr>
 <tr><td>18:</td><td>humanResource</td><td>id</td><td>The id of the staff member. </td></tr>
-<tr><td>18:</td><td>humanResource</td><td>preferenceLevel</td><td>The preference level for the staff member. </td></tr>Default value: 1.0. </td></tr>
+<tr><td>18:</td><td>humanResource</td><td>preferenceLevel</td><td>The preference level for the staff member. Default value: 1.0. </td></tr>
 <tr><td>21:</td><td>relatedTasks</td><td>-</td><td>A list with all the tasks that are related to the given task. </td></tr>
 <tr><td>22:</td><td>alternativeTask</td><td>id</td><td>Field indicating a task that may be performed in place of the given task.</td></tr>
 <tr><td>23:</td><td>nonOverlappingTask</td><td>id</td><td>Field indicating a task that may not be executed at the same time as the given task.</td></tr>
