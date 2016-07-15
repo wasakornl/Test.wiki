@@ -1,6 +1,5 @@
-File: matrices.xml
 
-XML File
+##XML File
 
 	1:	<?xml version="1.0"?>
 	2:	
@@ -24,11 +23,11 @@ XML File
 	20:	  ⁞
 	21:	</matrices>
 
- 1.6.2.	Description
+##Description
 
 The matrices.xml file presents all distance and time matrices for a given instance.
 
- 1.6.3.	Details
+##Details
 
 <table>
 <tr>
