@@ -1,4 +1,3 @@
-#Benchmark WSRP Instance
 
 This document explains data structure of WSRP instances. There are 42 instances grouped into 6 scenarios. Each scenario has 7 problem instances. A zip folder contains data for an instance. Each zip folder contains 9 files.
 
