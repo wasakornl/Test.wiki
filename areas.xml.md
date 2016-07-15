@@ -1,14 +1,15 @@
-File #1: areas.xml
+File: areas.xml
 
 XML File
 
-     <?xml version="1.0"?> 
-      <areas version="2.0">  
-        <area id="xs:integer">  
-        <location id="xs:integer"/>  
-        ⁞  
-        </area>  
-     </areas>  
+	1:	<?xml version="1.0"?>
+	2:	
+	3:	<areas version="2.0">
+	4:	  <area id="xs:integer">
+	5:	    <location id="xs:integer"/>
+	6:	    ⁞
+	7:	  </area>
+	8:	</areas>
 
 
 
