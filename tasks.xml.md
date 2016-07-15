@@ -1,6 +1,5 @@
-File: tasks.xml
 
-XML File
+##XML File
 
 	1:	<?xml version="1.0"?>
 	2:	
@@ -37,11 +36,11 @@ XML File
 	33:	  ⁞
 	34:	</tasks>
 
- 1.5.2.	Description
+##Description
 
 The tasks.xml file presents the information regarding the visits. It describes where the task must be performed, how and what the requirements are.
 
- 1.5.3.	Details
+##Details
 
 <table>
 <tr>
