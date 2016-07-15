@@ -1,6 +1,5 @@
-File: humanresource.xml
 
-XML File
+##XML File
 
 	1:	<?xml version="1.0"?>
 	2:	
@@ -41,10 +40,10 @@ XML File
 	35:	</humanResources>
 	36:	
 
- 1.3.2.	Description
+##	Description
 	The humanresources.xml file presents all the information and preferences of staff members. The file is composed by a list of staff members each one with its basic data and preferences.
 
- 1.3.3. Details
+## Details
 <table>
 <tr>
     <th>Line</th>
